@@ -1,7 +1,7 @@
 # MWC Marketing Calendar
 
 Static site for Men's Wellness Centers' social content calendar and daily Postiz reports.
-Live at https://qwendor.github.io/mwc-marketing-calendar/
+Live at https://mwc-marketing-calendar.pages.dev/ (Cloudflare Pages, redeploys on every push to main)
 
 - `index.html`: the whole page (calendar, statics, footage, reports, rules).
 - `img/`: post pictures. `data/report.js`: report numbers, rebuilt daily.
