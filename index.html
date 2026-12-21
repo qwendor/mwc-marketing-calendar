@@ -25,6 +25,8 @@ a{color:var(--orT)}
 nav.top{position:sticky;top:0;z-index:5;background:var(--navy);color:var(--cream);padding:0 max(5vw,16px)}
 nav.top .wrap{display:flex;gap:4px;align-items:center;overflow-x:auto}
 nav.top b{font-family:Oswald,sans-serif;font-size:19px;margin-right:14px;white-space:nowrap;color:var(--cream)}
+nav.top .wrap>*{flex:none}
+@media(max-width:720px){nav.top .wrap{flex-wrap:wrap;overflow-x:visible;gap:0 2px}nav.top b{width:100%;padding-top:10px}nav.top a{padding:8px 8px 10px}}
 nav.top a{color:#d9dcea;text-decoration:none;padding:14px 12px;white-space:nowrap;font-weight:500;border-bottom:3px solid transparent;min-height:44px}
 nav.top a[aria-current=page]{color:#fff;border-color:var(--or)}
 .hero{background:var(--navy);color:var(--cream)}
@@ -287,7 +289,7 @@ button.lnk:focus-visible{outline:3px solid var(--or);outline-offset:2px}
 
 <script src="data/report.js"></script>
 <script>
-const BUILD='20261221021753';
+const BUILD='20261221022002';
 (function(){let shown=false;async function chk(){if(shown||document.hidden)return;try{const v=(await fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'')).trim();if(v&&v!==BUILD){shown=true;const b=document.createElement('div');b.setAttribute('role','status');b.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;background:#0B1029;color:#fff;padding:10px 14px;border-radius:10px;font:600 15px Inter,sans-serif;display:flex;gap:12px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.3)';b.innerHTML='This calendar was updated. <button type="button" style="font:600 15px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:8px;border:0;background:#fff;color:#0B1029;cursor:pointer">Reload</button>';b.querySelector('button').onclick=()=>location.reload();document.body.appendChild(b);}}catch(e){}}
 document.addEventListener('visibilitychange',chk);setInterval(chk,120000);setTimeout(chk,3000);})();
 </script>
