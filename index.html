@@ -50,6 +50,7 @@ section.view{display:none}section.view.on{display:block}
 .chip{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;border-radius:99px;padding:2px 9px;border:1px solid currentColor;white-space:nowrap}
 .chip.ready{color:var(--ok)}.chip.edit{color:var(--warn)}
 .chip.pc{color:var(--warn)}
+.day .chip{white-space:normal;max-width:100%;box-sizing:border-box}
 .chip.trim{color:var(--warn)}.chip.shoot{color:var(--info)}.chip.hold{color:var(--stop)}.chip.design{color:var(--mute)}
 .legend{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .mgrid{gap:6px}
@@ -286,7 +287,7 @@ button.lnk:focus-visible{outline:3px solid var(--or);outline-offset:2px}
 <script src="data/report.js"></script>
 <script>
 {
-const ST={ready:'Finished file in Drive',pc:'Edited, not in Drive yet',trim:'Finished cut in Drive, needs a trim',edit:'Raw footage only, needs an edit',find:'Footage not in Drive',check:'Waiting on a check',shoot:'Needs a shoot',hold:'Waiting on a yes'};
+const ST={ready:'Finished, in Drive',pc:'Edited, not in Drive',trim:'Cut in Drive, needs trim',edit:'Raw only, needs edit',find:'Footage not in Drive',check:'Waiting on a check',shoot:'Needs a shoot',hold:'Waiting on a yes'};
 const CTA='Book at bookmwc.com or call 866-344-4955.';
 const STY={
 quote:{n:'Provider quote on a frame grab',d:'One line from that day\'s video over a still pulled from the same clip. His name small under it.',use:'Sundays and Wednesdays, and any day a Dr. Kent or Stainback clip runs.',mk:'<div class="mock photo" style="color:#fff"><div class="big">"Kids remember who showed up."</div><div style="margin-top:8px;font-size:14px">Dr. Kent, Men\'s Wellness Centers</div></div>'},
