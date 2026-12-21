@@ -192,7 +192,6 @@ button.lnk:focus-visible{outline:3px solid var(--or);outline-offset:2px}
 <section class="view" id="v-plan">
 <div class="hero band"><div class="wrap">
 <h1>January 2027: everything filmed runs first, with Stainback and Dr. Kent trading days</h1>
-<p>Draft for Cooper's review, in the F4 December calendar's format. Nothing here has been scheduled, posted or shared with Eric. Click any day in the calendar for its frame-zero image, how the video plays, a real example video with its numbers, the script and the caption.</p>
 <div class="kpis" id="kpis"></div>
 </div></div>
 <div class="band"><div class="wrap">
@@ -289,7 +288,7 @@ button.lnk:focus-visible{outline:3px solid var(--or);outline-offset:2px}
 
 <script src="data/report.js"></script>
 <script>
-const BUILD='20261221142833';
+const BUILD='20261221143406';
 (function(){let shown=false;async function chk(){if(shown||document.hidden)return;try{const v=(await fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'')).trim();if(v&&v!==BUILD){shown=true;const b=document.createElement('div');b.setAttribute('role','status');b.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;background:#0B1029;color:#fff;padding:10px 14px;border-radius:10px;font:600 15px Inter,sans-serif;display:flex;gap:12px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.3)';b.innerHTML='This calendar was updated. <button type="button" style="font:600 15px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:8px;border:0;background:#fff;color:#0B1029;cursor:pointer">Reload</button>';b.querySelector('button').onclick=()=>location.reload();document.body.appendChild(b);}}catch(e){}}
 document.addEventListener('visibilitychange',chk);setInterval(chk,120000);setTimeout(chk,3000);})();
 </script>
